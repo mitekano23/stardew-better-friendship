@@ -1,36 +1,45 @@
 {
     // Config settings
-    "config.option.prompt_speak.name": "村人たちとの会話を促す",
-    "config.option.prompt_speak.description": "今日、村人と話をしていない場合、吹き出しが表示されます。",
+    "config.option.prompt_speak.name": "会話の目印を表示する",
+    "config.option.prompt_speak.description": "今日まだ話していない住人の頭上に目印を表示します。",
 
-    "config.option.gift_preference.name": "ギフトの表示",
-    "config.option.gift_preference.description": "プレゼントは現在所持しているものから、受取人の好み、商品の品質、最も安い価格の順に並べたものです。",
+    "config.option.gift_preference.name": "プレゼント候補の条件",
+    "config.option.gift_preference.description": "プレゼント候補に含める好みの下限を設定します。持ち物から、相手の好み、品質の高さ、価格の安さの順に候補を並べます。",
     "config.option.gift_preference.value.love": "大好きなものだけ表示",
-    "config.option.gift_preference.value.like": "好きなもの以上を表示",
-    "config.option.gift_preference.value.neutral": "普通なもの以上を表示",
-    "config.option.gift_preference.value.none": "非表示",
+    "config.option.gift_preference.value.like": "好き・大好きなものを表示",
+    "config.option.gift_preference.value.neutral": "普通・好き・大好きなものを表示",
+    "config.option.gift_preference.value.none": "候補を表示しない",
 
-    "config.option.gift_max_count.name": "プレゼントの最大表示数",
-    "config.option.gift_max_count.description": "表示が繰り返されるまでのプレゼントの最大表示数",
+    "config.option.only_known_tastes.name": "好みが判明しているものだけ提案する",
+    "config.option.only_known_tastes.description": "以前に贈ったことがあるなど、その住人の好みがすでに判明している品だけを候補にします。",
 
-    "config.option.gift_display_time.name": "プレゼント表示時間(ミリ秒)",
-    "config.option.gift_display_time.description": "プレゼントが表示されるまでの時間をミリ秒単位で指定します。",
+    "config.option.gift_max_count.name": "プレゼント候補の最大数",
+    "config.option.gift_max_count.description": "吹き出しに順番に表示するプレゼント候補の上限です。",
 
-    "config.option.gift_generic_prompts.name": "一般的なプレゼントの表示",
-    "config.option.gift_generic_prompts.description": "村人がプレゼントを受け取ることができるが、インベントリにその人の好みに合うものがない場合、ほぼ全員が好むものを表示する。",
+    "config.option.gift_display_time.name": "候補1つあたりの表示時間（ミリ秒）",
+    "config.option.gift_display_time.description": "プレゼント候補を1つずつ表示する時間をミリ秒単位で設定します。",
 
-    "config.option.ignore_maxed.name": "最大友好度時は非表示",
-    "config.option.ignore_maxed.description": "友好度が減衰しない状態の場合、吹き出しを非表示にする。",
+    "config.option.gift_generic_prompts.name": "プレゼントを渡せる目印を表示する",
+    "config.option.gift_generic_prompts.description": "住人にプレゼントを渡せるとき、持ち物に条件に合う品がない場合や候補を非表示にしている場合でも、プレゼントの目印を表示します。",
 
-    "config.option.spouse_prompts.name": "配偶者への吹き出しは優先表示",
-    "config.option.spouse_prompts.description": "配偶者への会話やプレゼントの吹き出しを常に表示する(この設定は他の設定より優先度が高い)。",
+    "config.option.ignore_maxed.name": "友好度が下がらない相手の表示を省く",
+    "config.option.ignore_maxed.description": "友好度が自然に下がらない相手には、会話の目印やプレゼント候補を表示しません。",
 
-    "config.option.only_highest_quality.name": "最高品質のみを表示",
-    "config.option.only_highest_quality.description": "所持しているアイテムの最高品質のみ表示。例：ゴールドとシルバー品質のアイテムを持っている場合、ゴールド品質のみが提案される。",
+    "config.option.spouse_prompts.name": "配偶者の目印を常に表示する",
+    "config.option.spouse_prompts.description": "ほかの設定にかかわらず、配偶者には会話とプレゼントの目印を常に表示します。",
 
-    "config.option.enable_bubbles.name": "[!]吹き出しを有効化",
-    "config.option.enable_bubbles.description": "吹き出しを村人の上に表示できるようにする。警告：これをオフにすると、このMODで有効になっているすべての吹き出しが非表示になります(会話やプレゼントの提案など)。",
+    "config.option.only_highest_quality.name": "同じ品は最高品質のものだけ表示する",
+    "config.option.only_highest_quality.description": "同じ品を複数の品質で持っているときは、最も品質の高いものだけを候補にします。たとえば金品質と銀品質を持っている場合は、金品質だけが候補になります。",
 
+    "config.option.enable_bubbles.name": "[!] 吹き出しを有効にする",
+    "config.option.enable_bubbles.description": "住人の頭上に吹き出しを表示します。オフにすると、会話の目印やプレゼント候補など、このMODの吹き出しがすべて非表示になります。",
+    
     "config.option.bubble_display_range.name": "表示範囲",
-    "config.option.bubble_display_range.description": "吹き出しが表示される範囲。"
+    "config.option.bubble_display_range.description": "吹き出しを表示する距離を設定します。",
+
+    "config.option.bubble_scale.name": "吹き出しの大きさ",
+    "config.option.bubble_scale.description": "住人の頭上に表示する吹き出しの大きさを設定します。",
+
+    "config.option.bubble_fade_duration.name": "吹き出しのフェード時間（ミリ秒）",
+    "config.option.bubble_fade_duration.description": "吹き出しが徐々に現れたり消えたりする時間を、ミリ秒単位で設定します。0にするとフェードなしで切り替わります。"
 }
